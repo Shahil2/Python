@@ -11,10 +11,10 @@
 # func1()
 # func2()
 
-a= 10
+a= 10  #Global Varibale
 def func1():
     global a
-    a=100
+    a=100  # Local Variable
     b=200
     print(a)
     print(b)
