@@ -10,7 +10,7 @@ limit=0
 # print(list)
 while limit!=5:
     num=int(input("Enter number:"))
-    list.append(num)
+    # list.append(num)
     list.insert(limit, num)
     limit+=1
 print(list)
