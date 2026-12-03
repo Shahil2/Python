@@ -2,7 +2,7 @@
 # print(num)
 
 list=[]
-limit=0
+i=0
 # for i in range(5):
 #     n=int(input("Enter number: "))
 #     list.append(n)
@@ -10,13 +10,13 @@ limit=0
 # print(list)
 # for i in list:
 #     print(i)
-while limit!=5:
+while i!=5:
     num=int(input("Enter number:"))
     # list.append(num)
-    list.insert(limit, num)
-    limit+=1
+    list.insert(i, num)
+    i+=1
 print(list)
-limit=0
-while limit!=5:
-    print(list[limit])
-    limit+=1
+i=0
+while i!=5:
+    print(list[i])
+    i+=1
