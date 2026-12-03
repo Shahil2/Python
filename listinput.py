@@ -11,5 +11,6 @@ limit=0
 while limit!=5:
     num=int(input("Enter number:"))
     list.append(num)
+    list.insert(limit, num)
     limit+=1
 print(list)
