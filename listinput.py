@@ -6,6 +6,7 @@ limit=0
 # for i in range(5):
 #     n=int(input("Enter number: "))
 #     list.append(n)
+#     list.insert(i,n)
 # print(list)
 while limit!=5:
     num=int(input("Enter number:"))
