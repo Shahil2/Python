@@ -18,4 +18,4 @@ print(l)
 l.clear()
 print(l)
 del l
-print(l)
+# print(l)
