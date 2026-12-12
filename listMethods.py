@@ -8,7 +8,7 @@ print(l)
 # l.append([60,70])
 # print(l)
 l.extend([60,70])
-print(l)9
+print(l)
 l.insert(2,25)
 print(l)
 l.pop()
