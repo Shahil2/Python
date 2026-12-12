@@ -11,11 +11,29 @@
 # print(t4)
 # print(type(t4))
 
-l=[10,20,30]
-print(l)
-l[1]=200
-print(l)
-t=(10,20,30)
-print(t)
-t[1]=200
-print(t)
+# l=[10,20,30]
+# print(l)
+# l[1]=200
+# print(l)
+# t=(10,20,30)
+# print(t)
+# t[1]=200
+# print(t)
+
+
+ # tuple insetion and deletion
+# t=(10,20,30,40,50)
+# print(t)
+# t1=t[:2]+(25,)+t[2:]
+# print(t1)
+# t2=t1[:2]+t1[3:]
+# print(t2)
+
+# Packing and Unpacking
+studentInfo=("Peter",[10,20,30])
+print(type(studentInfo))
+name,mark=studentInfo
+print(name)
+print(type(name))
+print(mark)
+print(type(mark))
