@@ -30,10 +30,16 @@
 # print(t2)
 
 # Packing and Unpacking
-studentInfo=("Peter",[10,20,30])
-print(type(studentInfo))
-name,mark=studentInfo
-print(name)
-print(type(name))
-print(mark)
-print(type(mark))
+# studentInfo=("Peter",[10,20,30])
+# print(type(studentInfo))
+# name,mark=studentInfo
+# print(name)
+# print(type(name))
+# print(mark)
+# print(type(mark))
+name=['Virat','Rohit','Dhoni','ABC']
+jersy_no=[18,45,7,17]
+county=['London','IND','IND']
+ipt_team=["RCB","MI"]
+res=list(zip(name,jersy_no,county,ipt_team))
+print(res)
