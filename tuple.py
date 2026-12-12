@@ -37,9 +37,19 @@
 # print(type(name))
 # print(mark)
 # print(type(mark))
+
+
+# name=['Virat','Rohit','Dhoni','ABC']
+# jersy_no=[18,45,7,17]
+# county=['London','IND','IND']
+# ipt_team=["RCB","MI"]
+# res=list(zip(name,jersy_no,county,ipt_team))
+# print(res)
+
+from itertools import zip_longest
 name=['Virat','Rohit','Dhoni','ABC']
 jersy_no=[18,45,7,17]
 county=['London','IND','IND']
 ipt_team=["RCB","MI"]
-res=list(zip(name,jersy_no,county,ipt_team))
+res=list(zip_longest(name,jersy_no,county,ipt_team))
 print(res)
