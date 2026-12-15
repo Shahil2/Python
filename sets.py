@@ -17,15 +17,44 @@
 #     print(i,j)
 
 # empty set
-s=set()
-print(type(s))
-i=0
-while i<=4:
-    num=int(input("Enter a num"))
-    s.add(num)
-    i+=1
-print(s)
-s.update([60,70])
-print(s)
-s.discard(50)
-print(s)
+# s=set()
+# print(type(s))
+# i=0
+# while i<=4:
+#     num=int(input("Enter a num"))
+#     s.add(num)
+#     i+=1
+# print(s)
+# s.update([60,70])
+# print(s)
+# s.discard(50)
+# print(s)
+
+# s1={1,2,3,4}
+# s2={3,4,5,6}
+# s3=s1.union(s2)
+# print(s3)
+# s4=s1.intersection(s2)
+# print(s4)
+# s5=s1.difference(s2)
+# print(s5)
+# s6=s2.difference(s1)
+# print(s6)
+# s7=s1.symmetric_difference(s2)
+# print(s7)
+
+# subset and superset
+s1={1,2,3,4}
+s2={1,2}
+print(s1.issubset(s2))
+print(s1.issuperset(s2))
+print(s2.issuperset(s1))
+print(s2.issubset(s1))
+
+# Disjoint Set
+s1={1,2,3,4,}
+s2={3,4,5,6}
+s3={5,6,7,8}
+print(s1.isdisjoint(s2))
+print(s2.isdisjoint(s3))
+print(s1.isdisjoint(s3))
