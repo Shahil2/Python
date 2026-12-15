@@ -9,5 +9,13 @@ ob=B()
 ob.disp_A()
 ob.disp_B()
 
+class A:
+    def __init__(self):
+        self.a=20
+class B(A):
+    pass
+ob=B()
+print(ob.a)
+
 
 # Multi-Level Inheritance
