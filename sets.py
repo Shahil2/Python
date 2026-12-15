@@ -61,11 +61,17 @@ print(s1.isdisjoint(s3))
 
 
 # Frozen Set
-s1={1,2,3,4}
-print(s1)
-s1.add(5)
+# s1={1,2,3,4}
+# print(s1)
+# s1.add(5)
 
 s2=frozenset([1,2,3,4])
+# print(s2)
+# s2.add(5)
+# print(s2)
+# s1={1,2,{3,4},5,6}
+# print(s1)
+s2={1,2,(3,4),5,6}
 print(s2)
-s2.add(5)
-print(s2)
+s3={1,2,{3,4},5,6}
+print(s3)
