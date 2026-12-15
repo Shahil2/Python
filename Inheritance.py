@@ -17,5 +17,16 @@ class B(A):
 ob=B()
 print(ob.a)
 
+class A:
+    def __init__(self):
+        self.a=10
+class B(A):
+    def __init__(self):
+        self.b=20
+        A.__init__(self)
+        super().__init__()
+ob=B()
+print(ob.b)
+print(ob.a)
 
 # Multi-Level Inheritance
