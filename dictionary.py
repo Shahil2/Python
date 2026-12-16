@@ -5,3 +5,7 @@ student={
 }
 print(student)
 print(type(student))
+student["usn"]=1202
+print(student)
+student["age"]=20
+print(student)
