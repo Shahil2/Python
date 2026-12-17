@@ -25,13 +25,30 @@
 #     print(i)
 # for i in emp.items():
 #     print(i)
-Person={
-    "Name":"Rahul",
-    "age":91,
-    "Phonenumber":{"mob":1122,"land":7799},
-    "addr":{"Per":"thailand","resi":"zinbu"}
-}
-print(Person)
-print(Person["Name"])
-print(Person["Phonenumber"]["mob"])
-print(Person["addr"]["resi"])
+# Person={
+#     "Name":"Rahul",
+#     "age":91,
+#     "Phonenumber":{"mob":1122,"land":7799},
+#     "addr":{"Per":"thailand","resi":"zinbu"}
+# }
+# print(Person)
+# print(Person["Name"])
+# print(Person["Phonenumber"]["mob"])
+# print(Person["addr"]["resi"])
+import copy
+
+customer={"Name":"Amar",
+          "age":60,
+          "phone":{"mob":7420,
+                   "land":8420
+                   }
+
+          }
+c1=customer
+c2=customer.copy()
+c3=copy.deepcopy(customer)
+customer["age"]=70
+customer["phone"]["land"]=5812
+print(c1)
+print(c2)
+print(c3)
