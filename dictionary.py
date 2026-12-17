@@ -35,20 +35,29 @@
 # print(Person["Name"])
 # print(Person["Phonenumber"]["mob"])
 # print(Person["addr"]["resi"])
-import copy
+# import copy
+#
+# customer={"Name":"Amar",
+#           "age":60,
+#           "phone":{"mob":7420,
+#                    "land":8420
+#                    }
+#
+#           }
+# c1=customer
+# c2=customer.copy()
+# c3=copy.deepcopy(customer)
+# customer["age"]=70
+# customer["phone"]["land"]=5812
+# print(c1)
+# print(c2)
+# print(c3)
 
-customer={"Name":"Amar",
-          "age":60,
-          "phone":{"mob":7420,
-                   "land":8420
-                   }
-
-          }
-c1=customer
-c2=customer.copy()
-c3=copy.deepcopy(customer)
-customer["age"]=70
-customer["phone"]["land"]=5812
-print(c1)
-print(c2)
-print(c3)
+emp_id=[101,102,103,104]
+names=["Gaythri","Lakshmi","Rani","Sita"]
+res=dict(zip(emp_id,names))
+print(res)
+sal=[8000,10000,5000,15000]
+addr=["BTM","Kormangala","HSR","JP Nagar"]
+res1=dict(zip(emp_id,zip(names,sal,addr)))
+print(res1)
