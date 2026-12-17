@@ -59,5 +59,8 @@ res=dict(zip(emp_id,names))
 print(res)
 sal=[8000,10000,5000,15000]
 addr=["BTM","Kormangala","HSR","JP Nagar"]
-res1=dict(zip(emp_id,zip(names,sal,addr)))
-print(res1)
+# res1=dict(zip(emp_id,names,sal,addr)
+# print(res1)
+info=list(zip(names,sal,addr))
+res2=dict(zip(emp_id,info))
+print(res2)
