@@ -58,6 +58,7 @@ class C:
         self.c=30
         A.__init__(self)
         B.__init__(self)
+        A.__init__(self)
     def out(self):
         print(self.a+self.c+self.b)
 
