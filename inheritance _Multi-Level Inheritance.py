@@ -45,10 +45,11 @@ class Arth(Mul):
         print(a/b)
 a1=Arth()
 a1.add(10,20)
-
+print("Overwritting")
 class A:
     def __init__(self):
         self.a=10
+        self.b=50
 class B:
     def __init__(self):
         self.a=20
@@ -58,7 +59,7 @@ class C:
         A.__init__(self)
         B.__init__(self)
     def out(self):
-        print(self.a+self.c)
+        print(self.a+self.c+self.b)
 
 ot=C()
 ot.out()
