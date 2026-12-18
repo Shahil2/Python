@@ -1,30 +1,58 @@
 # single level
-class Father:
-    def house(self):
-        print("Father owns a house")
+class Person:
+    def display_name(self):
+        print("Name: Shahil")
 
-class Son(Father):
-    def bike(self):
-        print("Son owns a bike")
+class Student(Person):
+    def display_course(self):
+        print("Course: B.Tech CSE")
 
-obj = Son()
-obj.house()
-obj.bike()
+# Object creation
+obj = Student()
+
+obj.display_name()
+obj.display_course()
 
 # multi level inheritance
-class Grandfather:
-    def house(self):
-        print("Grandfather owns a house")
 
-class Father(Grandfather):
-    def car(self):
-        print("Father owns a car")
+class Person:
+    def display_name(self):
+        print("Name: Shahil")
 
-class Son(Father):
-    def bike(self):
-        print("Son owns a bike")
+class Student(Person):
+    def display_course(self):
+        print("Course: B.Tech CSE")
 
-obj = Son()
-obj.house()
-obj.car()
-obj.bike()
+
+class Result(Student):
+    def display_mark(self):
+        print("Mark: 85")
+
+obj = Result()
+
+obj.display_name()
+obj.display_course()
+obj.display_mark()
+
+# Heirarchical
+
+class Person:
+    def display_name(self):
+        print("Name: Shahil")
+
+class Student(Person):
+    def display_course(self):
+        print("Course: B.Tech CSE")
+
+class Teacher(Person):
+    def display_subject(self):
+        print("Subject: Python")
+
+obj1 = Student()
+obj2 = Teacher()
+
+obj1.display_name()
+obj1.display_course()
+
+obj2.display_name()
+obj2.display_subject()
