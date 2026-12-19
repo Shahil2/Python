@@ -28,14 +28,24 @@
 # fun1()
 # print("Pgm ended")
 
+# try:
+#     a=int(input("Enter a value:"))
+#     b=input("Enter a value:")
+#     res=a/b
+#     print(res)
+# except ValueError:
+#     print("ITs a  Value Error")
+# except ZeroDivisionError:
+#     print("Its a Zero division Error")
+# except Exception as e:
+#     print("Other Error")
+
+
 try:
     a=int(input("Enter a value:"))
-    b=input("Enter a value:")
+    b=int(input("Enter a value:"))
     res=a/b
     print(res)
-except ValueError:
-    print("ITs a  Value Error")
-except ZeroDivisionError:
-    print("Its a Zero division Error")
 except Exception as e:
-    print("Other Error")
+    print("Error Occurred")
+    print(e.__str__())
